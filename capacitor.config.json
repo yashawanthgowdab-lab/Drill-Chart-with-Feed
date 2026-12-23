@@ -1,0 +1,8 @@
+{
+  "appId": "com.momentainnotech.drillchart",
+  "appName": "Momenta Drill Chart",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
